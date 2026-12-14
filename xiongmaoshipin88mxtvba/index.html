@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>熊猫视频88mxtv_熊猫视频高清影视播放平台_熊猫视频在线观看资源站</title>
+<meta name="description" content="熊猫视频88mxtv是面向影迷的高清影视在线观看平台，提供电影、剧集、纪录片与综艺精选片单，支持分类筛选、收藏点赞与多端流畅播放体验。">
+<meta name="keywords" content="熊猫视频88mxtv,熊猫视频,高清影视,在线观看,影视资源,影视片单">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="熊猫视频88mxtv_熊猫视频高清影视播放平台">
+<meta property="og:description" content="熊猫视频88mxtv汇聚电影、剧集、纪录片与综艺精选，高清流畅在线观看，片单持续更新。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#1f6f5c;
+    --brand-deep:#134a3d;
+    --brand-soft:#e3f2ed;
+    --accent:#e0873a;
+    --ink:#16211d;
+    --ink-2:#4a5a54;
+    --line:#d8e3df;
+    --bg:#f6faf8;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(19,74,61,.09);
+    --radius:16px;
+    --max:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:clamp(15px,.55vw + 13px,17px);
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px;}
+  .wrap{width:min(100% - 2rem,var(--max));margin-inline:auto;}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em;}
+  h1{font-size:clamp(1.7rem,3.4vw,2.7rem);}
+  h2{font-size:clamp(1.3rem,2.4vw,1.85rem);}
+  h3{font-size:clamp(1.05rem,1.6vw,1.2rem);}
+  p{margin:0 0 1em;color:var(--ink-2);}
+  .skip{position:absolute;left:-9999px;}
+  .skip:focus{left:1rem;top:1rem;z-index:99;background:#fff;padding:.6rem 1rem;border-radius:8px;box-shadow:var(--shadow);}
+
+  /* 顶部 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,250,248,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+  .logo{
+    font-weight:800;font-size:clamp(1.05rem,2vw,1.3rem);
+    color:var(--brand-deep);white-space:nowrap;letter-spacing:.02em;
+    display:flex;align-items:center;gap:.5rem;
+  }
+  .logo .mark{
+    width:30px;height:30px;border-radius:9px;flex:none;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  }
+  nav.main{margin-left:auto;}
+  nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main a{
+    display:block;padding:.5rem .8rem;border-radius:999px;
+    font-size:.92rem;color:var(--ink-2);transition:.2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+  .nav-toggle{
+    margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+    border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--brand-deep);cursor:pointer;
+  }
+  @media (max-width:860px){
+    .navbar{flex-wrap:wrap;}
+    .nav-toggle{display:block;}
+    nav.main{width:100%;margin-left:0;display:none;}
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;padding:.4rem 0 .8rem;gap:0;}
+    nav.main a{padding:.65rem .8rem;border-radius:10px;}
+  }
+
+  /* Hero */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(224,135,58,.16),transparent 60%),
+      linear-gradient(165deg,var(--brand-deep),#1c5d4d 70%);
+    color:#eaf5f0;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.8rem);align-items:center;}
+  @media (max-width:860px){.hero-grid{grid-template-columns:1fr;}}
+  .hero h1{color:#fff;margin-bottom:.4em;}
+  .hero h1 em{font-style:normal;color:#ffc78f;}
+  .hero p{color:#c9e3da;max-width:38em;}
+  .hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem;}
+  .btn{
+    display:inline-block;border:0;cursor:pointer;font:inherit;
+    padding:.72rem 1.35rem;border-radius:999px;font-weight:600;transition:.22s;
+  }
+  .btn-primary{background:var(--accent);color:#241507;}
+  .btn-primary:hover{background:#f0a054;transform:translateY(-2px);}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#eaf5f0;border:1px solid rgba(255,255,255,.35);}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);}
+  .hero-figure{
+    border-radius:22px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.35);
+    border:1px solid rgba(255,255,255,.18);
+  }
+  .hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.18);}
+  .hero-stats b{display:block;font-size:1.35rem;color:#fff;}
+  .hero-stats span{font-size:.85rem;color:#a9ccc1;}
+
+  /* 通用 section */
+  section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+  .sec-head{max-width:46em;margin-bottom:1.6rem;}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.16em;font-weight:700;
+    color:var(--brand);background:var(--brand-soft);padding:.28rem .8rem;border-radius:999px;margin-bottom:.7rem;
+  }
+  .grid{display:grid;gap:1.1rem;}
+  .g3{grid-template-columns:repeat(3,1fr);}
+  .g4{grid-template-columns:repeat(4,1fr);}
+  .g2{grid-template-columns:repeat(2,1fr);}
+  @media (max-width:1024px){.g4{grid-template-columns:repeat(2,1fr);}.g3{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:680px){.g4,.g3,.g2{grid-template-columns:1fr;}}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.15rem 1.25rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd6cd;}
+  .card h3{margin-bottom:.4em;}
+  .card p{font-size:.94rem;margin-bottom:.5em;}
+  .tag{
+    display:inline-block;font-size:.75rem;padding:.12rem .55rem;border-radius:6px;
+    background:var(--brand-soft);color:var(--brand-deep);margin-right:.35rem;
+  }
+
+  /* 内容卡片带图 */
+  .post{overflow:hidden;padding:0;display:flex;flex-direction:column;}
+  .post img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .5s;}
+  .post:hover img{transform:scale(1.05);}
+  .post-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+  .post-body p{font-size:.9rem;}
+  .post-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.7rem;font-size:.82rem;color:#7b8b85;}
+
+  /* 筛选 */
+  .filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.42rem 1rem;border-radius:999px;cursor:pointer;font:inherit;font-size:.88rem;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .search-box{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+  .search-box input{
+    flex:1 1 240px;min-width:0;padding:.65rem 1rem;border-radius:999px;
+    border:1px solid var(--line);font:inherit;background:#fff;color:var(--ink);
+  }
+  .search-box input::placeholder{color:#97a8a1;}
+  .search-tip{font-size:.88rem;color:var(--accent);margin:0 0 .8rem;min-height:1.2em;}
+  .empty-tip{display:none;padding:1rem;text-align:center;color:var(--ink-2);border:1px dashed var(--line);border-radius:12px;}
+
+  /* 列表型 */
+  .list-item{
+    display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+    padding:1rem 1.15rem;border:1px solid var(--line);border-radius:12px;background:#fff;
+    transition:.2s;
+  }
+  .list-item:hover{border-color:#bcd6cd;box-shadow:var(--shadow);}
+  .list-item .num{font-weight:800;color:var(--brand);font-size:1.1rem;width:2em;}
+  .list-item h3{margin:0 0 .15em;font-size:1rem;}
+  .list-item p{margin:0;font-size:.86rem;}
+  .badge{font-size:.74rem;background:#fdf0e1;color:#a45d17;padding:.15rem .5rem;border-radius:6px;}
+
+  /* 点赞 / 收藏 / 分享 */
+  .interact{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;}
+  .act{
+    border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+    padding:.4rem .9rem;font:inherit;font-size:.84rem;color:var(--ink-2);transition:.2s;
+    display:inline-flex;align-items:center;gap:.35rem;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .act.liked{background:#fdeee6;border-color:#eaa878;color:#a4580f;}
+  .act.saved{background:var(--brand-soft);border-color:#9bc9b9;color:var(--brand-deep);}
+
+  /* FAQ */
+  details.faq{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1.1rem;margin-bottom:.7rem;transition:.2s;
+  }
+  details.faq[open]{border-color:#9bc9b9;box-shadow:var(--shadow);}
+  details.faq summary{
+    cursor:pointer;font-weight:600;color:var(--ink);list-style:none;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  details.faq summary::-webkit-details-marker{display:none;}
+  details.faq summary::after{content:"＋";color:var(--brand);font-weight:700;}
+  details.faq[open] summary::after{content:"－";}
+  details.faq p{margin:.7rem 0 0;font-size:.93rem;}
+
+  /* 时间线 */
+  .timeline{list-style:none;margin:0;padding:0 0 0 1.1rem;border-left:2px solid var(--line);}
+  .timeline li{position:relative;padding:0 0 1.3rem 1rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:-1.62rem;top:.45rem;width:10px;height:10px;
+    border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #fdf0e1;
+  }
+  .timeline b{color:var(--brand-deep);}
+  .timeline p{font-size:.9rem;margin:.15em 0 0;}
+
+  /* 简介块 */
+  .about-block{
+    display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;
+    background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(1.2rem,3vw,2rem);
+  }
+  @media (max-width:860px){.about-block{grid-template-columns:1fr;}}
+  .about-block img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;}
+
+  /* 订阅 */
+  .cta-band{
+    background:linear-gradient(140deg,var(--brand),#2a8a72);
+    color:#eef8f4;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+    display:flex;flex-wrap:wrap;gap:1.2rem;justify-content:space-between;align-items:center;
+  }
+  .cta-band h2{color:#fff;margin-bottom:.3em;}
+  .cta-band p{color:#c8e7dd;margin:0;}
+
+  footer.site{background:#10201b;color:#b9cdc6;padding:2.6rem 0 1.4rem;margin-top:1rem;font-size:.9rem;}
+  footer.site .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+  @media (max-width:760px){footer.site .fgrid{grid-template-columns:1fr;gap:1.4rem;}}
+  footer.site h3{color:#e8f3ef;font-size:.98rem;margin-bottom:.7em;}
+  footer.site a{color:#b9cdc6;}
+  footer.site a:hover{color:#ffc78f;}
+  footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+  .copyline{border-top:1px solid #24382f;margin-top:1.8rem;padding-top:1rem;color:#8ea79e;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+    background:#134a3d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+    opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;
+    width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+    background:#fff;color:var(--brand-deep);font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand);color:#fff;}
+
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="mark">熊</span>熊猫视频88mxtv</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台介绍</a></li>
+        <li><a href="#library">精选片库</a></li>
+        <li><a href="#chart">热度榜单</a></li>
+        <li><a href="#guides">观影指南</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高清影视 · 在线观看</span>
+        <h1>熊猫视频88mxtv：把好片装进你的<em>日常时光</em></h1>
+        <p>熊猫视频88mxtv 是一个以高清影视在线观看为核心的观影平台，涵盖电影、剧集、纪录片与综艺精选内容。我们以清晰的分类、稳定的播放与持续更新的片单，陪伴每一个想安静看片的夜晚。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览精选片库</a>
+          <a class="btn btn-ghost" href="#guides">查看观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>4,800+</b><span>入库影视条目</span></div>
+          <div><b>26</b><span>细分内容分类</span></div>
+          <div><b>每日</b><span>片单更新节奏</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="熊猫视频88mxtv 影院观影氛围主视觉，放映厅座椅与荧幕光影" width="1200" height="750" loading="eager">
+      </figure>
+    </div>
+  </div>
+
+  <!-- 平台介绍 -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">平台介绍</span>
+        <h2>熊猫视频88mxtv 是什么：一个专注观影体验的影视资源站</h2>
+        <p>很多影迷都遇到过同样的困扰：想看的片子分散在不同平台，找片要翻半天，播放时又常常卡顿。熊猫视频88mxtv 从这些真实的需求出发，把「找得到、看得清、放得顺」当作最基础的三个目标。</p>
+      </div>
+      <div class="about-block">
+        <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=900&q=70" alt="熊猫视频88mxtv 高清影视在线观看界面氛围图，电视荧幕与遥控器" width="900" height="675" loading="lazy">
+        <div>
+          <h3>内容组织：以类型与场景双维度检索</h3>
+          <p>在熊猫视频88mxtv，片库并非简单堆叠。我们按照电影、剧集、纪录片、综艺、动画等主干类型做一级划分，再以「通勤短看」「周末长片」「亲子共赏」「深夜独处」等生活场景做二级标签，让不同时间的你都能快速找到合适的那一部。</p>
+          <h3>播放体验：让流畅成为默认选项</h3>
+          <p>播放器支持多清晰度切换与断点续播记录，网络波动时会自动降级码率保证连贯。页面结构保持轻量，图片按需加载，移动端优先的响应式布局让手机、平板与桌面端保持一致的浏览节奏，减少等待感。</p>
+          <h3>片单维护：持续更新的编辑推荐</h3>
+          <p>熊猫视频88mxtv 的编辑组每周整理主题片单，例如「华语现实主义佳作」「冷门高分悬疑」「自然纪录长镜头」，并在节假日与档期节点推出专题合集。片单会标注推荐理由与适看人群，避免只看标题踩雷。</p>
+        </div>
+      </div>
+
+      <div class="grid g3" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>清晰分类，减少找片成本</h3>
+          <p>26 个细分分类与场景标签叠加，首页即可完成从「想看什么类型」到「现在就打开」的两步跳转，熊猫视频88mxtv 把检索路径缩短到最少。</p>
+        </article>
+        <article class="card">
+          <h3>多端同步，随身观影</h3>
+          <p>登录后收藏与播放进度自动同步，在通勤路上看了一半的剧集，回家可以在大屏继续。熊猫视频88mxtv 的跨端体验不做割裂处理。</p>
+        </article>
+        <article class="card">
+          <h3>内容健康，编辑把关</h3>
+          <p>入库条目经过人工核验，简介与标签如实描述内容风格与适看年龄，帮助家庭用户在熊猫视频88mxtv 为孩子挑选更合适的动画与科普节目。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选片库 + 筛选 + 搜索 -->
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">精选片库</span>
+        <h2>熊猫视频88mxtv 精选片库：按类型快速定位</h2>
+        <p>下面的片单由熊猫视频88mxtv 编辑组从近期入库内容中挑选，覆盖电影、剧集、纪录片与综艺。你可以使用筛选标签缩小范围，或在搜索框中输入片名、题材关键词即时过滤。</p>
+      </div>
+
+      <div class="search-box">
+        <label class="skip" for="pubSearch">搜索片单</label>
+        <input id="pubSearch" type="search" placeholder="输入片名或题材，如：悬疑、纪录片、公路" autocomplete="off">
+        <button class="chip" id="clearSearch" type="button">清空</button>
+      </div>
+      <p class="search-tip" id="searchTip"></p>
+
+      <div class="filter-bar" role="group" aria-label="片库类型筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="movie" type="button">电影</button>
+        <button class="chip" data-cat="series" type="button">剧集</button>
+        <button class="chip" data-cat="doc" type="button">纪录片</button>
+        <button class="chip" data-cat="variety" type="button">综艺</button>
+      </div>
+
+      <div class="grid g3" id="pubGrid">
+        <article class="card post" data-cat="movie" data-key="山谷来信 剧情 家庭 公路">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="熊猫视频88mxtv 电影《山谷来信》剧照，山间公路与远行车辆" width="800" height="450" loading="lazy">
+          <div class="post-body">
+            <h3>山谷来信</h3>
+            <p>一封迟到二十年的家书，把两代人重新拉回同一条山路。熊猫视频88mxtv 收录的这部公路剧情片，节奏舒缓，适合周末长看。</p>
+            <div><span class="tag">剧情</span><span class="tag">公路</span></div>
+            <div class="post-foot"><span>片长 118 分钟</span><span>·</span><span>编辑推荐</span></div>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="series" data-key="雾港档案 悬疑 罪案 剧集">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="熊猫视频88mxtv 剧集《雾港档案》氛围图，雨中港口与夜灯" width="800" height="450" loading="lazy">
+          <div class="post-body">
+            <h3>雾港档案</h3>
+            <p>十二集单元式悬疑剧，每一集围绕一桩旧案展开，主线在港口城市的雾气中慢慢浮现。熊猫视频88mxtv 标注为高能烧脑向。</p>
+            <div><span class="tag">悬疑</span><span class="tag">罪案</span></div>
+            <div class="post-foot"><span>全 12 集</span><span>·</span><span>周更</span></div>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="doc" data-key="潮汐之间 纪录片 自然 海洋">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=70" alt="熊猫视频88mxtv 纪录片《潮汐之间》画面，海浪拍打礁石" width="800" height="450" loading="lazy">
+          <div class="post-body">
+            <h3>潮汐之间</h3>
+            <p>四季拍摄的海洋纪录片，记录潮间带生物的日常与迁徙。镜头安静克制，是熊猫视频88mxtv 片库中非常适合亲子共赏的自然题材。</p>
+            <div><span class="tag">纪录片</span><span class="tag">自然</span></div>
+            <div class="post-foot"><span>6 集 × 45 分钟</span><span>·</span><span>高清</span></div>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="variety" data-key="周五夜话 综艺 访谈 生活">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=70" alt="熊猫视频88mxtv 综艺《周五夜话》录制现场，访谈沙发与暖色灯光" width="800" height="450" loading="lazy">
+          <div class="post-body">
+            <h3>周五夜话</h3>
+            <p>一档慢节奏访谈综艺，每期请一位普通职业者聊生活细节。熊猫视频88mxtv 将其归入「下班后放松」场景推荐。</p>
+            <div><span class="tag">综艺</span><span class="tag">访谈</span></div>
+            <div class="post-foot"><span>每期 60 分钟</span><span>·</span><span>周更</span></div>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="movie" data-key="第七次日落 科幻 剧情 电影">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="熊猫视频88mxtv 科幻电影《第七次日落》视觉图，星云与航天器" width="800" height="450" loading="lazy">
+          <div class="post-body">
+            <h3>第七次日落</h3>
+            <p>近未来设定下的软科幻作品，讨论记忆与选择。画面质感出色，在熊猫视频88mxtv 的科幻分类中长期占据推荐位。</p>
+            <div><span class="tag">科幻</span><span class="tag">剧情</span></div>
+            <div class="post-foot"><span>片长 132 分钟</span><span>·</span><span>4K 片源</span></div>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="series" data-key="长街食光 剧集 美食 都市">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="熊猫视频88mxtv 剧集《长街食光》场景，街边小馆与热腾腾的餐食" width="800" height="450" loading="lazy">
+          <div class="post-body">
+            <h3>长街食光</h3>
+            <p>以一条老街的餐馆为舞台，讲三代人的手艺与人情。熊猫视频88mxtv 建议空腹观看，属于治愈系都市剧集。</p>
+            <div><span class="tag">都市</span><span class="tag">美食</span></div>
+            <div class="post-foot"><span>全 24 集</span><span>·</span><span>已完结</span></div>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="doc" data-key="纸上山河 纪录片 人文 历史">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="熊猫视频88mxtv 人文纪录片《纸上山河》画面，书架与古旧典籍" width="800" height="450" loading="lazy">
+          <div class="post-body">
+            <h3>纸上山河</h3>
+            <p>从古籍修复师的视角切入，讲述文献背后的地理与人事。熊猫视频88mxtv 人文分类的口碑之作，适合安静时段观看。</p>
+            <div><span class="tag">人文</span><span class="tag">历史</span></div>
+            <div class="post-foot"><span>8 集</span><span>·</span><span>编辑力荐</span></div>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="variety" data-key="一起造屋 综艺 生活 真人秀">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=70" alt="熊猫视频88mxtv 生活综艺《一起造屋》场景，木工工具与改造中的房间" width="800" height="450" loading="lazy">
+          <div class="post-body">
+            <h3>一起造屋</h3>
+            <p>素人合作改造旧屋的生活类综艺，节奏轻快，细节真实。熊猫视频88mxtv 将其列入「周末午后」片单。</p>
+            <div><span class="tag">真人秀</span><span class="tag">生活</span></div>
+            <div class="post-foot"><span>全 10 期</span><span>·</span><span>已完结</span></div>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="movie" data-key="雪线之上 电影 冒险 纪实风格">
+          <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=70" alt="熊猫视频88mxtv 冒险电影《雪线之上》剧照，雪山与登山者" width="800" height="450" loading="lazy">
+          <div class="post-body">
+            <h3>雪线之上</h3>
+            <p>纪实风格的登山题材电影，大量实景拍摄。熊猫视频88mxtv 标注为「大屏观看更佳」，适合搭配投影设备。</p>
+            <div><span class="tag">冒险</span><span class="tag">纪实</span></div>
+            <div class="post-foot"><span>片长 106 分钟</span><span>·</span><span>高清</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的片单，换个关键词试试，或点击「全部」查看熊猫视频88mxtv 完整推荐。</p>
+    </div>
+  </section>
+
+  <!-- 热度榜单 -->
+  <section id="chart" style="background:#eef6f2;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">热度榜单</span>
+        <h2>本周熊猫视频88mxtv 热度榜：影迷在追什么</h2>
+        <p>榜单依据站内收藏、点赞与完播率综合排序，每周一更新。熊猫视频88mxtv 保留完整的历史榜单记录，方便回看错过的热门内容。</p>
+      </div>
+      <div class="grid" style="gap:.7rem">
+        <article class="list-item">
+          <span class="num">01</span>
+          <div><h3>雾港档案</h3><p>悬疑剧集 · 讨论度持续走高，主线谜题在第八集迎来关键反转</p></div>
+          <span class="badge">剧集</span>
+        </article>
+        <article class="list-item">
+          <span class="num">02</span>
+          <div><h3>第七次日落</h3><p>科幻电影 · 视觉与配乐被频繁提及，二刷比例在熊猫视频88mxtv 排名前列</p></div>
+          <span class="badge">电影</span>
+        </article>
+        <article class="list-item">
+          <span class="num">03</span>
+          <div><h3>潮汐之间</h3><p>自然纪录片 · 亲子共赏场景播放量增长明显，适合假期观看</p></div>
+          <span class="badge">纪录片</span>
+        </article>
+        <article class="list-item">
+          <span class="num">04</span>
+          <div><h3>长街食光</h3><p>都市剧集 · 完结后热度不降，观众集中在晚间时段追看</p></div>
+          <span class="badge">剧集</span>
+        </article>
+        <article class="list-item">
+          <span class="num">05</span>
+          <div><h3>周五夜话</h3><p>访谈综艺 · 单期口碑发酵带动整季回看，熊猫视频88mxtv 评分稳定</p></div>
+          <span class="badge">综艺</span>
+        </article>
+      </div>
+      <div class="interact" style="margin-top:1.5rem">
+        <button class="act" id="likeBtn" type="button" aria-pressed="false">👍 觉得这份榜单有用 <span id="likeCount">236</span></button>
+        <button class="act" id="saveBtn" type="button" aria-pressed="false">☆ 收藏本周榜单</button>
+        <button class="act" id="copyBtn" type="button">🔗 复制本页链接</button>
+        <button class="act" id="shareBtn" type="button">📤 分享给影友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section id="guides">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观影指南</span>
+        <h2>在熊猫视频88mxtv 更舒服地看片：四个实用建议</h2>
+        <p>同样的内容，不同的观看方式会带来截然不同的体验。下面这些建议来自熊猫视频88mxtv 编辑组与影迷反馈的整理。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>按时间长度选内容</h3>
+          <p>工作日的碎片时间适合单集剧集或短纪录片，通勤 30 分钟可以看完一集《周五夜话》；周末整块时间再安排长片，《山谷来信》《第七次日落》这类 120 分钟上下的电影更值得完整投入。熊猫视频88mxtv 在播放页会标注片长，方便提前规划。</p>
+        </article>
+        <article class="card">
+          <h3>善用场景标签</h3>
+          <p>片库中的场景标签是熊猫视频88mxtv 的一个小巧思：「深夜独处」多为节奏缓、情绪浓的作品；「亲子共赏」以自然、科普与动画为主；「下班放松」偏向轻喜剧与访谈综艺。先选场景再选类型，比漫无目的浏览高效得多。</p>
+        </article>
+        <article class="card">
+          <h3>画质与网络平衡</h3>
+          <p>移动网络下建议选择自适应清晰度，熊猫视频88mxtv 播放器会根据实时带宽调整码率，避免反复缓冲；家庭宽带与 Wi-Fi 环境可以手动切换至高清或 4K 片源，配合大屏设备能更好呈现摄影与美术细节。</p>
+        </article>
+        <article class="card">
+          <h3>建立自己的片单</h3>
+          <p>看到感兴趣的条目先收藏，不必立刻观看。熊猫视频88mxtv 的收藏夹会按入库时间排列，方便你在空闲时回到「待看清单」。长期积累后，这份片单本身就是一份属于你的观影档案。</p>
+        </article>
+      </div>
+
+      <div class="about-block" style="margin-top:1.6rem">
+        <div>
+          <h3>关于内容的判断力</h3>
+          <p>熊猫视频88mxtv 相信，好的观影体验来自「合适」而非「最热」。榜单与推荐只是参考，真正的选择权在观众手里。我们尽量在简介中说明作品的风格、节奏与适看年龄，帮助你在打开之前就有合理预期。</p>
+          <p>如果你在片库中发现简介与实际内容不符，可以通过页面底部的反馈入口告知我们。编辑组会复核并修正标签，这也是熊猫视频88mxtv 内容质量持续改进的方式之一。</p>
+          <a class="btn btn-primary" href="#news">看看近期更新</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="熊猫视频88mxtv 家庭观影指南配图，客厅投影与沙发" width="900" height="675" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新动态 -->
+  <section id="news" style="background:#fbf7f1;border-block:1px solid #eee2d2;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">更新动态</span>
+        <h2>熊猫视频88mxtv 近期更新与内容日历</h2>
+        <p>记录片库扩充、功能优化与专题上线的节奏，帮助常来的影迷了解熊猫视频88mxtv 最近发生了什么。</p>
+      </div>
+      <div class="grid g2" style="align-items:start">
+        <ul class="timeline">
+          <li><b>12 月 1 日</b><p>「冬日长片计划」专题上线，收录 32 部适合慢看的长片与纪录片，《潮汐之间》在专题首页推荐。</p></li>
+          <li><b>11 月 26 日</b><p>播放器断点续播能力优化，跨端进度同步延迟进一步降低，熊猫视频88mxtv 移动端与桌面端记录保持一致。</p></li>
+          <li><b>11 月 18 日</b><p>悬疑分类新增「单元剧」标签，《雾港档案》等 9 部作品完成标签修订。</p></li>
+          <li><b>11 月 9 日</b><p>片库检索支持题材关键词模糊匹配，输入「公路」「自然」等词可直接命中相关片单。</p></li>
+          <li><b>10 月 30 日</b><p>「亲子共赏」专区扩充科普与自然类纪录片，新增适看年龄提示。</p></li>
+        </ul>
+        <div class="grid" style="gap:1rem">
+          <article class="card">
+            <h3>专题预告：年末片单回顾</h3>
+            <p>十二月中旬，熊猫视频88mxtv 将上线年度片单回顾，按剧情、悬疑、纪录、综艺四个方向整理本站播放与收藏数据靠前的作品，并附编辑短评。</p>
+          </article>
+          <article class="card">
+            <h3>功能预告：片单共享</h3>
+            <p>正在测试的片单共享功能允许用户把自己的收藏整理成公开列表，分享给朋友。该功能预计在熊猫视频88mxtv 下一次版本更新中开放。</p>
+          </article>
+          <article class="card">
+            <h3>编辑提示</h3>
+            <p>节日期间新片入库较集中，建议关注「最新入库」排序，避免错过刚上线的剧集首集。熊猫视频88mxtv 会在片库页顶部标明更新时间。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于熊猫视频88mxtv 的高频疑问</h2>
+        <p>整理影迷最常问的几个问题，点击标题即可展开查看解答。</p>
+      </div>
+      <details class="faq" open>
+        <summary>熊猫视频88mxtv 的片单多久更新一次？</summary>
+        <p>日常片库按周补充，编辑推荐片单通常每周更新一次，重大档期与节假日会推出专题合集。你可以在「更新动态」板块查看最近一次的内容调整记录。</p>
+      </details>
+      <details class="faq">
+        <summary>片库中的收藏和点赞有什么作用？</summary>
+        <p>收藏会把条目加入你的待看清单，便于空闲时集中观看；点赞则参与熊猫视频88mxtv 热度榜单的综合排序，帮助其他影迷发现口碑内容。两者都会保存在账户中，跨端同步。</p>
+      </details>
+      <details class="faq">
+        <summary>播放卡顿时可以怎么处理？</summary>
+        <p>建议先在播放器中切换为自适应清晰度，让熊猫视频88mxtv 根据当前带宽自动调整码率；若仍不流畅，可检查网络环境或稍后重试。桌面端与移动端的片源一致，切换设备不会影响进度记录。</p>
+      </details>
+      <details class="faq">
+        <summary>如何为孩子挑选合适的内容？</summary>
+        <p>熊猫视频88mxtv 在亲子相关条目中标注了适看年龄与内容风格提示，建议优先选择「亲子共赏」场景标签下的自然、科普与动画作品，并在观看前阅读简介。</p>
+      </details>
+      <details class="faq">
+        <summary>发现简介与实际内容不符怎么办？</summary>
+        <p>可以通过页面底部的反馈入口提交条目名称与具体问题，熊猫视频88mxtv 编辑组会复核标签与简介，确认后尽快修正，并在更新动态中记录较大范围的调整。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把熊猫视频88mxtv 加入你的浏览器收藏</h2>
+          <p>新片入库、主题片单与热度榜单持续更新，下一次想看电影时，这里应该更快一点。</p>
+        </div>
+        <div class="interact">
+          <a class="btn btn-primary" href="#library">前往精选片库</a>
+          <button class="btn btn-ghost" id="copyBtn2" type="button" style="color:#134a3d;background:#fff;border-color:#fff">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3>熊猫视频88mxtv</h3>
+        <p style="color:#b9cdc6">专注高清影视在线观看与精选片单整理，覆盖电影、剧集、纪录片与综艺。以清晰的分类和稳定的播放，陪伴每一次观影时光。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#intro">平台介绍</a></li>
+          <li><a href="#library">精选片库</a></li>
+          <li><a href="#chart">热度榜单</a></li>
+          <li><a href="#guides">观影指南</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li>华语剧情与公路电影</li>
+          <li>单元式悬疑剧集</li>
+          <li>自然与人文纪录片</li>
+          <li>慢节奏生活综艺</li>
+          <li>亲子共赏科普内容</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyline">
+      <span>© 2026 熊猫视频88mxtv · 高清影视在线观看与片单推荐</span>
+      <span>页面内容为品牌介绍与片单展示，更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"熊猫视频88mxtv",
+  "alternateName":"熊猫视频",
+  "url":"https://www.example.com/",
+  "description":"熊猫视频88mxtv是面向影迷的高清影视在线观看平台，提供电影、剧集、纪录片与综艺精选片单。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Brand",
+    "name":"熊猫视频88mxtv"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"熊猫视频88mxtv 的片单多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"日常片库按周补充，编辑推荐片单通常每周更新一次，重大档期与节假日会推出专题合集。"}},
+    {"@type":"Question","name":"片库中的收藏和点赞有什么作用？","acceptedAnswer":{"@type":"Answer","text":"收藏会把条目加入待看清单，点赞则参与熊猫视频88mxtv 热度榜单的综合排序，两者都会保存并跨端同步。"}},
+    {"@type":"Question","name":"播放卡顿时可以怎么处理？","acceptedAnswer":{"@type":"Answer","text":"可先在播放器中切换为自适应清晰度，让熊猫视频88mxtv 根据带宽自动调整码率，若仍不流畅请检查网络环境。"}},
+    {"@type":"Question","name":"如何为孩子挑选合适的内容？","acceptedAnswer":{"@type":"Answer","text":"优先选择亲子共赏场景标签下的自然、科普与动画作品，并在观看前阅读简介与适看年龄提示。"}}
+  ]
+}
+</script>
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 860){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰ 导航';
+      }
+    });
+  }
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 片库筛选 + 搜索
+  var chips = document.querySelectorAll('.chip[data-cat]');
+  var cards = document.querySelectorAll('#pubGrid .post');
+  var input = document.getElementById('pubSearch');
+  var tip = document.getElementById('searchTip');
+  var empty = document.getElementById('emptyTip');
+  var clearBtn = document.getElementById('clearSearch');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (input && input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var key = (card.dataset.key || '') + ' ' + card.textContent.toLowerCase();
+      var qOk = !q || key.toLowerCase().indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(empty) empty.style.display = shown === 0 ? 'block' : 'none';
+    if(tip){
+      if(q){ tip.textContent = '当前筛选：' + (currentCat === 'all' ? '全部类型' : '分类') + ' · 关键词「' + q + '」 · 共 ' + shown + ' 条'; }
+      else { tip.textContent = ''; }
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  if(input){ input.addEventListener('input', applyFilter); }
+  if(clearBtn){
+    clearBtn.addEventListener('click', function(){
+      if(input){ input.value = ''; }
+      applyFilter();
+      showToast('已清空搜索条件');
+    });
+  }
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  if(likeBtn){
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = parseInt(likeCount.textContent, 10);
+      likeCount.textContent = liked ? (n + 1) : (n - 1);
+      likeBtn.innerHTML = (liked ? '👍 已点赞 ' : '👍 觉得这份榜单有用 ') + '<span id="likeCount">' + (liked ? n + 1 : n) + '</span>';
+      likeCount = document.getElementById('likeCount');
+      showToast(liked ? '感谢认可，已计入热度参考' : '已取消点赞');
+    });
+  }
+
+  // 收藏
+  var saveBtn = document.getElementById('saveBtn');
+  if(saveBtn){
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏本周榜单' : '☆ 收藏本周榜单';
+      showToast(saved ? '已加入你的收藏夹' : '已取消收藏');
+    });
+  }
+
+  // 复制链接
+  function copyLink(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享给朋友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    } else {
+      fallbackCopy(url, done);
+    }
+  }
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); cb(); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  var copyBtn = document.getElementById('copyBtn');
+  var copyBtn2 = document.getElementById('copyBtn2');
+  if(copyBtn) copyBtn.addEventListener('click', copyLink);
+  if(copyBtn2) copyBtn2.addEventListener('click', copyLink);
+
+  // 分享
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = { title:'熊猫视频88mxtv 本周热度榜', text:'看看本周大家都在追什么', url: window.location.href };
+      if(navigator.share){
+        navigator.share(data).catch(function(){});
+      } else {
+        showToast('已生成分享提示，可复制链接发送给影友');
+      }
+    });
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
